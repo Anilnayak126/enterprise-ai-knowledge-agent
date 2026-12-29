@@ -1,6 +1,6 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-class settings(BaseSettings):
+class Settings(BaseSettings):
     DATABASE_URL: str
 
     model_config = SettingsConfigDict( 
@@ -8,3 +8,5 @@ class settings(BaseSettings):
         env_file_encoding='utf-8',
         extra='ignore'
     )
+
+settings = Settings()
