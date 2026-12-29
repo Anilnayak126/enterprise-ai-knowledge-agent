@@ -1,0 +1,16 @@
+[project]
+name = "enterprise-ai-knowledge-agent"
+version = "0.1.0"
+description = "Enterprise AI Knowledge and Operations Agent"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi>=0.168.5",
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "psycopg[binary]>=3.3.11",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.5",
+    "sqlalchemy>=2.1.10",
+    "uvicorn[standard]>=0.58.0",
+]
